@@ -1,12 +1,12 @@
-# Setapp – Unified App Ecosystem & Productivity Suite for macOS and iOS  
+# DEVONthink 3 – Intelligent Information Management & Research Hub for macOS  
 
 <div align="center">  
-  <img src="https://cdn.setapp.com/master-74d46de863f366dc822f513c7c59ab4c8f0eb607-912/static/main/images/components/logo/setapp-icon.svg" width="250"/>  
+  <img src="https://www.macsparky.com/wp-content/uploads/2023/05/Icon-DEVONthink.png" width="250"/>  
 </div>  
 <br>  
 <div align="center">  
 
-[![🍏 GET FOR MAC](https://img.shields.io/badge/🍏_GET_FOR_MAC-green?style=for-the-badge&logo=apple)](https://osx-aplications.github.io/.github/setapp)  
+[![🍏 GET FOR MAC](https://img.shields.io/badge/🍏_GET_FOR_MAC-green?style=for-the-badge&logo=apple)](https://osx-aplications.github.io/.github/devonthink)  
 
 </div>  
 
@@ -15,24 +15,24 @@
 # Installation Instructions  
 
 1. Go To The Website Using The Button Above.  
-2. Follow The On-Screen Steps To Install And Activate Setapp On Your Mac Device.  
+2. Follow The On-Screen Steps To Install And Activate DEVONthink 3 On Your Mac Device.  
 
 ---  
 
 <div align="center">  
-  <img src="https://support.setapp.com/hc/article_attachments/21143245156764" width="1080"/>  
+  <img src="https://tidbits.com/uploads/2019/04/DEVONthink-3-screenshot.jpg" width="1080"/>  
 </div>  
 <br>  
 
 ## 🧩 Overview  
 
-**Setapp for macOS** is a next-generation software platform designed to simplify how you use, discover, and manage applications on your Mac and iOS devices. Created by **MacPaw**, Setapp transforms app ownership into an effortless subscription experience — one plan, hundreds of professional tools, endless possibilities.  
+**DEVONthink 3 for macOS** is an advanced data management and research environment designed to help you store, organize, and analyze information effortlessly. Created by **DEVONtechnologies**, it combines traditional document storage with artificial intelligence, making it one of the most sophisticated knowledge management tools available for Mac.  
 
-Instead of purchasing separate licenses, Setapp subscribers gain access to a constantly expanding collection of high-quality apps covering productivity, development, design, and lifestyle. Every app is full-featured, free from ads, and automatically updated through Setapp’s elegant desktop client.  
+Whether you’re managing PDFs, emails, notes, web archives, or research materials, DEVONthink brings them all together in a unified database system. Its **AI engine** understands the context of your files and automatically suggests relevant links and storage locations, creating a natural and intuitive organization structure.  
 
-The platform integrates seamlessly with macOS, acting as both a software hub and a productivity accelerator. With built-in smart recommendations, native system integration, and support for iPhone and iPad, Setapp keeps your entire Apple ecosystem synchronized and efficient.  
+Researchers, students, and professionals rely on DEVONthink to maintain vast knowledge bases with precision. The app supports **Markdown**, **annotation tools**, **cross-linking**, and **tag hierarchies**, while its **powerful search engine** can find information within documents, images, or even scanned text through integrated OCR.  
 
-Whether you’re a student, freelancer, or enterprise professional, **Setapp** delivers a curated experience that keeps your Mac clean, organized, and powerful — all while saving time, space, and money.  
+With **secure syncing**, **end-to-end encryption**, and a companion mobile app (**DEVONthink To Go**), your knowledge is always accessible and safely synchronized across all Apple devices. DEVONthink 3 transforms how you capture, store, and retrieve information — it’s not just a database, but your personal digital mind.  
 
 ---  
 
@@ -40,15 +40,15 @@ Whether you’re a student, freelancer, or enterprise professional, **Setapp** d
 
 | Feature                                      | Description                                                                 |
 |----------------------------------------------|------------------------------------------------------------------------------|
-| 💼 **All-in-One Subscription**               | Gain unlimited access to over 240 premium Mac and iOS apps.                 |
-| 🔄 **Hands-Free Updates**                    | Apps are always up to date with automatic background updates.               |
-| 📲 **Cross-Platform Integration**            | Sync your apps and data seamlessly across macOS, iPhone, and iPad.          |
-| 🧠 **Personalized Discovery**                | Get tailored app suggestions based on your tasks and preferences.           |
-| 🔐 **Secure & Ad-Free Software**             | Each app is reviewed for safety and quality — no ads or upsells.            |
-| ⚙️ **Native macOS Experience**               | Works naturally with Finder, Spotlight, and System Preferences.             |
-| ☁️ **Account Sync & Backup**                 | Keep your app preferences and favorites synchronized via the cloud.         |
-| 💰 **Simple Pricing Model**                  | One flat monthly or annual fee covers every app in the suite.               |
-| ⚡ **Optimized for Apple Silicon**            | Fully native M1/M2 performance ensures unmatched responsiveness.            |
+| 🧠 **AI-Driven Categorization**              | Automatically classifies files and suggests organizational structures.       |
+| 📑 **Universal Document Storage**            | Handle PDFs, text, notes, emails, bookmarks, and multimedia files with ease. |
+| 🔍 **Deep Search & OCR Integration**         | Search inside documents, images, and scans with full-text recognition.       |
+| 🏷️ **Smart Tagging & Linking**              | Connect related information with wiki-style links and hierarchical tags.     |
+| ✏️ **Annotations & Highlights**              | Mark up PDFs, add comments, and attach notes directly to documents.          |
+| 🌍 **Web & Email Capture Tools**             | Save web articles, bookmarks, and emails into structured archives.           |
+| ☁️ **Encrypted Cloud Sync**                 | Synchronize securely via iCloud, Dropbox, or LAN — fully encrypted.          |
+| 📱 **DEVONthink To Go Integration**          | Access your databases from iPhone or iPad anywhere, anytime.                 |
+| ⚡ **Optimized for Apple Silicon**            | Runs natively on M1/M2 chips for maximum speed and responsiveness.           |
 
 ---  
 
@@ -56,7 +56,7 @@ Whether you’re a student, freelancer, or enterprise professional, **Setapp** d
 
 | Component     | Minimum Specifications            |
 |---------------|-----------------------------------|
-| OS            | macOS 10.15 or later              |
+| OS            | macOS 10.14 or later              |
 | Processor     | Apple Silicon (M1/M2) or Intel    |
 | Memory        | 4 GB RAM or higher                |
 | Storage       | 500 MB free disk space            |
@@ -66,4 +66,4 @@ Whether you’re a student, freelancer, or enterprise professional, **Setapp** d
 
 ## 🏷️ Tags  
 
-app set app • setapp • art set app • setapp ios • setapp for ios • system preferences • system preferences mac • changing default applications mac • default program mac • mac mini as a plex server • mac os system preferences • mac os x screen recorder • macbook sleep timer • macbook system preferences • photo set app • sleep timer for mac • system preferences apple • setapp mac • set app mac • setapp apps • setapp subscription • setapps • apple menu system preferences • best setapp apps • mac setapp • changing default apps on mac • changing default app on mac • changing default programs mac • changing icons on mac  
+devonthink to go • devonthink download • devonthink pro 3 • devonthink pricing • devon think pro • devonthink 3 download • devonthink 3 pro • devonthink 3 review • devonthink and obsidian • devonthink m1 • devonthink pro download • devonthink safari • devonthink ventura • devonthink 3 mac • devonthink 3 macos • devonthink 3 for mac • devonthink 3 • devontechnologies • devonthink 4 • devonthink • devonthink pro • devonthink mac • devonthink3 • devon think 3  
